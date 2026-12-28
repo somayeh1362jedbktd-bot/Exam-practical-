@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لیست کارها</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>لیست کارها</h1>
+      <p>افزودن، انجام‌شده، فیلتر Active / Done</p>
+    </header>
+
+    <form class="add-form" id="addForm" novalidate>
+      <input type="text" id="taskInput" class="task-input" placeholder="کار جدید..." autocomplete="off">
+      <button type="submit" id="addBtn" class="btn-add" disabled>افزودن</button>
+    </form>
+
+    <div class="filters" id="filters" role="group" aria-label="فیلتر کارها">
+      <button type="button" class="filter-btn is-active" data-filter="all">همه</button>
+      <button type="button" class="filter-btn" data-filter="active">فعال</button>
+      <button type="button" class="filter-btn" data-filter="done">انجام‌شده</button>
+    </div>
+
+    <div class="meta">
+      <span id="totalCount">۰ کار</span>
+      <span id="activeCount">۰ فعال مانده</span>
+    </div>
+
+    <ul class="task-list" id="taskList"></ul>
+
+    <p class="empty-state" id="emptyState" hidden>کاری برای نمایش نیست.</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
